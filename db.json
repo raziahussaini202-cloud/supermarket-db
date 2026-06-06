@@ -1,0 +1,62 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Apple",
+      "category": "Fruits",
+      "price": 2.99,
+      "stock": 50,
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 2,
+      "name": "Banana",
+      "category": "Fruits",
+      "price": 1.99,
+      "stock": 100,
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 3,
+      "name": "Milk",
+      "category": "Dairy",
+      "price": 3.99,
+      "stock": 30,
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 4,
+      "name": "Bread",
+      "category": "Bakery",
+      "price": 2.49,
+      "stock": 25,
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 5,
+      "name": "Orange Juice",
+      "category": "Beverages",
+      "price": 4.99,
+      "stock": 40,
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 6,
+      "name": "Eggs (12 pcs)",
+      "category": "Dairy",
+      "price": 5.99,
+      "stock": 20,
+      "image": "https://via.placeholder.com/150"
+    },
+    {
+      "id": 7,
+      "name": "Chicken Breast",
+      "category": "Meat",
+      "price": 8.99,
+      "stock": 15,
+      "image": "https://via.placeholder.com/150"
+    }
+  ],
+  "users": [],
+  "orders": []
+}
